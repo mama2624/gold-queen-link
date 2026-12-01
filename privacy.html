@@ -8,8 +8,9 @@
 <meta name="keywords" content="골드퀸 개인정보처리방침, link.gold-queen.com, 개인정보 처리방침, 쿠키, 애드센스, 구글 애널리틱스">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://link.gold-queen.com/privacy.html">
-<meta name="theme-color" content="#FAF6EE">
-<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FAF6EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="골드퀸">
 <meta property="og:title" content="개인정보처리방침 — 골드퀸">
@@ -162,6 +163,60 @@ footer .cp{margin-top:6px;font-size:11.5px;color:#7A7062}
   p,ul,ol{font-size:14px}
   .kv .row{grid-template-columns:1fr;gap:3px}
   .bar .brand small{letter-spacing:.28em}
+}
+
+/* ============================================================
+   기기·브라우저가 다크 모드일 때 (삼성 인터넷 다크 모드 포함)
+   · 라이트(아이보리) 화면을 강제 반전시키지 않고, 같은 금빛 계열의
+     검은 화면으로 직접 그려서 글자·테두리가 뭉개지지 않게 합니다.
+   ============================================================ */
+@media (prefers-color-scheme: dark){
+  :root{color-scheme:dark}
+  html,body{background-color:#000;color:#F4EFE6}
+  body{
+    background-image:
+      radial-gradient(120% 55% at 50% -10%, rgba(233,198,126,.065) 0%, rgba(233,198,126,0) 62%),
+      radial-gradient(80% 40% at 100% 102%, rgba(233,198,126,.030) 0%, rgba(233,198,126,0) 60%);
+    background-repeat:no-repeat;
+  }
+  .wrap{background:none}
+  .bar .brand{color:#F8F3E8}
+  .bar .brand small{color:#E9C67E}
+  .bar .back{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.13);color:#DCD4C5}
+  .bar .back svg{color:#E9C67E}
+  .bar .back:hover{border-color:rgba(233,198,126,.45);color:#F6E3B4}
+  h1{color:#F6E3B4}
+  .kicker{color:#E9C67E}
+  .meta{color:#A79E90}
+  .orn i{background:linear-gradient(90deg,rgba(233,198,126,0),rgba(233,198,126,.5),rgba(233,198,126,0))}
+  .summary{background:linear-gradient(160deg,rgba(233,198,126,.11) 0%,rgba(233,198,126,.025) 100%);border-color:rgba(233,198,126,.32);box-shadow:none}
+  .summary h2{color:#E9C67E}
+  .summary li{color:#E6DFD2}
+  .summary b{color:#FBF3E4}
+  .summary li::before{background:#E9C67E}
+  .toc{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.10)}
+  .toc p{color:#E9C67E}
+  .toc ol,.toc a{color:#D8D0C2}
+  .toc a:hover{color:#F6E3B4}
+  h2{color:#F6E3B4;border-bottom-color:rgba(233,198,126,.24)}
+  h2 .no{color:#E9C67E}
+  h3{color:#F0E6D2}
+  p,ul,ol{color:#E6DFD2}
+  li b,p b{color:#FBF3E4}
+  a{color:#E9C67E;border-bottom-color:rgba(233,198,126,.4)}
+  a:hover{color:#F6E3B4}
+  .small{color:#A79E90}
+  .note{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.09);color:#D8D0C2}
+  .note b{color:#FBF3E4}
+  .kv .row{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.09)}
+  .kv dt{color:#E9C67E}
+  .kv dd{color:#E6DFD2}
+  .kv dd code{background:rgba(233,198,126,.15);color:#F3DFB4}
+  footer{border-top-color:rgba(233,198,126,.18)}
+  footer .mark{color:#F0E7D5}
+  footer .fl,footer .fl a{color:#A79E90}
+  footer .fl a:hover{color:#F6E3B4}
+  footer .cp{color:#A79E90}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
